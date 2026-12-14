@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 480">
+  <g fill="#205441">
+    <path d="M225 116Q208-10 4 25Q76 184 225 116M224 118Q297-19 453 53Q365 188 224 118"/>
+    <path d="M214 120Q79 67 19 245Q179 286 214 120"/>
+  </g>
+  <g fill="none" stroke="#e9b869" stroke-width="3">
+    <path d="M34 40Q130 59 215 111M419 60Q323 68 242 114M44 224Q91 169 210 123"/>
+  </g>
+  <path fill="none" stroke="#205441" stroke-width="12" d="M238 35Q215 157 128 316M220 118L332 240"/>
+  <circle cx="203" cy="221" r="83" fill="#c02d2c"/>
+  <circle cx="336" cy="246" r="92" fill="#f54932"/>
+  <path d="M166 204q4-14 24-21M299 210q6-13 25-16" fill="none" stroke="#ffd99d" stroke-linecap="round" stroke-width="12"/>
+  <g transform="translate(147 347) rotate(24)">
+    <ellipse rx="104" ry="119" fill="#e83928"/>
+    <ellipse rx="88" ry="102" fill="#ffb360"/>
+    <path fill="#f5e6ae" d="M0-77C-93-83-99 94 0 79C99 94 93-83 0-77"/>
+    <path fill="#688052" d="M-6-67C-80-60-80 68-6 69ZM6-67C80-60 80 68 6 69Z"/>
+  </g>
+</svg>

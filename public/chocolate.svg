@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 230">
+  <defs>
+    <g id="piece">
+      <path d="M0 0h90v90H0" fill="#4a271c"/>
+      <path d="M0 0h90L74 17H16L16 73 0 90" fill="#ba623a"/>
+      <path d="M16 17h58v56H16" fill="#864026"/>
+      <path d="M90 0v90L74 73V17" fill="#612c1b"/>
+    </g>
+  </defs>
+  <g transform="translate(48 59) rotate(-17)">
+    <use href="#piece"/><use href="#piece" x="92"/><use href="#piece" y="92"/>
+  </g>
+  <use href="#piece" transform="translate(203 114) rotate(19)"/>
+</svg>
