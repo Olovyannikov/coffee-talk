@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 392">
+  <ellipse cx="176" cy="355" rx="161" ry="24" fill="#c5894a"/>
+  <rect x="50" y="54" width="252" height="303" rx="39" fill="#2c5146"/>
+  <path d="M62 112H290V301Q290 337 252 337H100Q62 337 62 301Z" fill="#7f3929"/>
+  <defs>
+    <pattern id="fruit" width="78" height="72" patternUnits="userSpaceOnUse">
+      <circle fill="#c32c27" cx="18" cy="17" r="16"/>
+      <circle fill="#ff6731" cx="58" cy="15" r="13"/>
+      <circle fill="#e64527" cx="24" cy="54" r="15"/>
+      <circle fill="#ff9e39" cx="61" cy="53" r="14"/>
+      <path d="M9 15l4-5M55 49l5-3M17 51l4-4" stroke="#ffe0a6" stroke-width="4" stroke-linecap="round"/>
+    </pattern>
+  </defs>
+  <path d="M62 133Q111 106 162 133T290 122V301Q290 337 252 337H100Q62 337 62 301Z" fill="url(#fruit)"/>
+  <path d="M46 63H306M44 265H309" stroke="#193b30" stroke-width="21" stroke-linecap="round"/>
+  <rect x="156" y="21" width="44" height="38" rx="8" fill="#193b30"/>
+  <path d="M180 24V10H239V40" stroke="#193b30" stroke-width="10" stroke-linejoin="round" fill="none"/>
+  <g fill="#fff1d8">
+    <circle cx="104" cy="96" r="9"/><circle cx="145" cy="122" r="6"/>
+    <circle cx="187" cy="95" r="6"/><circle cx="226" cy="111" r="10"/><circle cx="266" cy="87" r="4"/>
+  </g>
+  <path d="M92 94V220" stroke="#ffeac4" stroke-opacity=".5" stroke-width="12" stroke-linecap="round"/>
+</svg>

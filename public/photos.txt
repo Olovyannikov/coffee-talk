@@ -1,0 +1,78 @@
+На слайде 2 практикума использованы Coffee berries on the plant, иллюстрация зелёного зерна и кадр tray.jpg. Далее номера слайдов относятся к полной лекции.
+
+Фотографии из Wikimedia Commons
+
+«Coffea arabica tree» — MuRiIrUm
+https://commons.wikimedia.org/wiki/File:Coffea_arabica_tree.jpg
+CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/
+
+«Coffee berries on the plant» — Hannes wilms
+https://commons.wikimedia.org/wiki/File:Coffee_berries_on_the_plant.jpg
+CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/
+
+«Ripe sour cherries on a branch» — Rklz2
+https://commons.wikimedia.org/wiki/File:Ripe_sour_cherries_on_a_branch.jpg
+CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/
+
+«Bunch Of Grapes On Vine» — Panelxf
+https://commons.wikimedia.org/wiki/File:Bunch_Of_Grapes_On_Vine.jpg
+CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
+
+«Coffee farmers harvesting coffee» — Jameswasswa
+https://commons.wikimedia.org/wiki/File:Coffee_farmers_harvesting_coffee.jpg
+CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/
+
+«Plantation Coffee Harvester Kaui 2020» — ImagePerson
+https://commons.wikimedia.org/wiki/File:Plantation_Coffee_Harvester_Kaui_2020.jpg
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+
+Слайды 26, 27, 29 и 32. Кадры из локальных копий документальных фильмов.
+Время указано для версий, которые используются на занятии.
+
+«A Film About Coffee», режиссёр Брэндон Лопер
+03:39 — bloom.jpg, пузырьки на поверхности кофе в воронке
+19:38 — pulper.jpg, подача ягод
+21:22 — tanks.jpg, чаны на станции обработки
+51:11 — beds.jpg, сушильные столы
+27:20 — cherry-sort.jpg, ягоды в воде
+27:40 — drum.jpg, барабанный ростер
+26:32 — sample.jpg, отбор пробы
+25:32 — tray.jpg, охлаждение обжаренного кофе
+
+«The Coffee Man», режиссёр Джефф Ханн
+05:14 — whole-fruit.jpg, целые плоды на сушильном столе
+05:23 — dried-cherries.jpg, ягоды перед шелушением
+
+Слайд 28. Зелёное зерно — учебная иллюстрация, созданная с помощью ИИ.
+
+На слайдах 3, 4, 26, 27, 29 и 32 браузер кадрирует фотографии под размер области показа.
+
+Слайд 36. Вкусовое колесо кофе
+Русская адаптация. Оригинальное колесо Coffee Taster’s Flavor Wheel — Specialty Coffee Association и World Coffee Research.
+https://sca.coffee/sca-news/how-to-use-the-flavor-wheel-in-eight-steps-ab2hy
+https://worldcoffeeresearch.org/resources/sensory-lexicon
+Структура и цвета взяты из электронной версии Harsh Zalavadiya.
+https://github.com/hc-oss/coffee-flavor-wheel/blob/master/coffee-flavors.ts
+Перевод и векторная вёрстка подготовлены для этой лекции.
+
+Лицензия на программный пакет coffee-flavor-wheel
+MIT License
+Copyright (c) 2019 Harsh Zalavadiya
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.

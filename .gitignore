@@ -6,3 +6,5 @@ components.d.ts
 *.local
 .slidev
 .idea
+__pycache__/
+*.pyc

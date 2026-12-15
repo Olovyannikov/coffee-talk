@@ -4,7 +4,11 @@
   "private": true,
   "scripts": {
     "dev": "slidev",
-    "build": "slidev build"
+    "dev:deep": "slidev deep.md",
+    "build": "node scripts/build.mjs",
+    "build:pages": "node scripts/build.mjs /coffee-talk/",
+    "publish:pages": "bash scripts/publish-pages.sh",
+    "photos": "node scripts/harvest-photos.mjs"
   },
   "dependencies": {
     "@slidev/cli": "^52.15.2",

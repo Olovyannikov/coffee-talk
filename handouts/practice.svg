@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 794 1123">
+  <style>
+    text { font-family: Arial, sans-serif; font-size: 15px; fill: #281d19 }
+    .title, .heading { font-family: Georgia, serif; font-weight: bold }
+    .title { font-size: 36px }
+    .heading { font-size: 25px; fill: #99261f }
+    .small { font-size: 14px }
+    .bold, .head text { font-weight: bold }
+    .head text { font-size: 13px; text-anchor: middle }
+    .line { fill: none; stroke: #8d7f77; stroke-width: 1 }
+    .shade { fill: #f9e8d0 }
+  </style>
+  <rect width="794" height="1123" fill="white"/>
+  <g transform="translate(48 0)">
+    <text class="title" y="74">Батч-брю и эспрессо</text>
+    <text x="458" y="72">Имя</text>
+    <path class="line" d="M500 75H698"/>
+    <text y="110">Зерно</text><text x="458" y="110">Дата</text>
+    <path class="line" d="M55 113H422M500 113H698"/>
+    <text class="bold" y="148">Оцени каждое ощущение отдельно. 0 — не замечаю, 5 — очень интенсивное.</text>
+    <text y="171">Сначала запиши своё впечатление, затем обсуди чашку с группой.</text>
+
+    <text class="heading" y="218">01   Эталонный эспрессо</text>
+    <text y="252">Доза</text><text x="124" y="252">г</text>
+    <text x="163" y="252">Выход</text><text x="297" y="252">г</text>
+    <text x="337" y="252">Время</text><text x="492" y="252">с</text>
+    <text x="530" y="252">Помол</text>
+    <path class="line" d="M43 255H116M219 255H289M395 255H484M591 255H698"/>
+    <text y="291">Когда включаем таймер?</text>
+    <text y="330">Сладость</text><text x="194" y="330">Кислотность</text><text x="414" y="330">Горечь</text>
+    <text y="369">Какой вкус хочу повторить?</text>
+    <path class="line" d="M191 294H698M79 333H148M296 333H365M478 333H547M210 372H698"/>
+
+    <text class="heading" y="420">02   Два батча</text>
+    <text x="263" y="418" class="bold">1 : 17</text>
+    <text x="330" y="418">Для 60 г кофе понадобится 1 020 г воды.</text>
+    <text y="449">Сохрани дозу, фильтр и программу. Для батча Б сделай помол чуть крупнее.</text>
+    <g transform="translate(0 468)">
+      <rect class="shade" width="698" height="33"/>
+      <path class="line" d="M0 0H698V119H0ZM0 33H698M0 76H698M54 0V119M151 0V119M226 0V119M306 0V119M406 0V119M501 0V119M614 0V119"/>
+      <g class="head" transform="translate(0 21)">
+        <text x="27">Батч</text><text x="102">Помол</text><text x="188">Кофе, г</text><text x="266">Вода, г</text>
+        <text x="356">Мин : сек</text><text x="454">Сладость</text><text x="558">Кислотность</text><text x="656">Горечь</text>
+      </g>
+      <text class="bold" x="21" y="60">А</text><text class="bold" x="21" y="103">Б</text>
+    </g>
+    <text y="621">Какой батч подам гостю и почему?</text>
+    <path class="line" d="M258 624H698M0 660H698"/>
+
+    <text class="heading" y="708">03   Мои два эспрессо</text>
+    <text y="737">Сверь дозу и выход с техкартой. Проверь распределение кофе и трамбовку.</text>
+    <g transform="translate(0 755)">
+      <rect class="shade" width="698" height="33"/>
+      <path class="line" d="M0 0H698V119H0ZM0 33H698M0 76H698M54 0V119M151 0V119M226 0V119M306 0V119M406 0V119M501 0V119M614 0V119"/>
+      <g class="head" transform="translate(0 21)">
+        <text x="27">№</text><text x="102">Помол</text><text x="188">Доза, г</text><text x="266">Выход, г</text>
+        <text x="356">Время, с</text><text x="454">Сладость</text><text x="558">Кислотность</text><text x="656">Горечь</text>
+      </g>
+      <text class="bold" x="22" y="60">1</text><text class="bold" x="22" y="103">2</text>
+    </g>
+    <text y="910">Что изменю после первого пролива и чего жду?</text>
+    <text y="949">Что изменилось во второй чашке?</text>
+    <text y="988">Что заметил напарник?</text>
+    <text y="1027">Какую настройку оставлю и почему?</text>
+    <path class="line" d="M350 913H698M255 952H698M183 991H698M273 1030H698"/>
+    <text class="small bold" y="1069">Пролив слишком быстрый? Попробуй чуть мельче. Слишком медленный? Чуть крупнее.</text>
+  </g>
+</svg>
